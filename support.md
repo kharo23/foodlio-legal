@@ -1,16 +1,16 @@
-# Foodlio — Supporto / Support
+# Saltworth — Supporto / Support
 
 ## 🇮🇹 Assistenza
 
-Hai bisogno di aiuto con Foodlio? Siamo qui per te.
+Hai bisogno di aiuto con Saltworth? Siamo qui per te.
 
 **Email:** [kharonte.appdev@gmail.com](mailto:kharonte.appdev@gmail.com)
 Rispondiamo entro 48 ore lavorative.
 
 ### Domande frequenti
 
-**Come calcola Foodlio il food cost?**
-Aggiungi gli ingredienti con costo e spreco, crea le ricette con il prezzo di vendita: Foodlio calcola food cost %, margine e prezzo consigliato in tempo reale.
+**Come calcola Saltworth il food cost?**
+Aggiungi gli ingredienti con costo e spreco, crea le ricette con il prezzo di vendita: Saltworth calcola food cost %, margine e prezzo consigliato in tempo reale.
 
 **I miei dati sono al sicuro?**
 Sì. Ricette, ingredienti e report restano in locale sul tuo dispositivo. Dettagli nella [Privacy Policy](./).
@@ -27,15 +27,15 @@ Documenti legali: [Privacy Policy](./) · [Termini di Servizio](./terms)
 
 ## 🇬🇧 Support
 
-Need help with Foodlio? We're here.
+Need help with Saltworth? We're here.
 
 **Email:** [kharonte.appdev@gmail.com](mailto:kharonte.appdev@gmail.com)
 We reply within 48 business hours.
 
 ### FAQ
 
-**How does Foodlio calculate food cost?**
-Add ingredients with cost and waste, create recipes with a selling price: Foodlio computes food cost %, margin and suggested price in real time.
+**How does Saltworth calculate food cost?**
+Add ingredients with cost and waste, create recipes with a selling price: Saltworth computes food cost %, margin and suggested price in real time.
 
 **Is my data safe?**
 Yes. Recipes, ingredients and reports stay locally on your device. See the [Privacy Policy](./index-en).

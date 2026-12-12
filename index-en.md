@@ -1,4 +1,4 @@
-# Privacy Policy — Foodlio
+# Privacy Policy — Saltworth
 
 **Last updated: June 7, 2026**
 
@@ -8,8 +8,8 @@
 
 ---
 
-This policy describes how the **Foodlio** application ("the App") processes user
-data. Foodlio is an app for food cost calculation and recipe/ingredient
+This policy describes how the **Saltworth** application ("the App") processes user
+data. Saltworth is an app for food cost calculation and recipe/ingredient
 management, designed for restaurateurs, chefs and consultants.
 
 ## 1. Data Controller
@@ -19,7 +19,7 @@ The data controller is **Kharonte** (developer of the App), reachable at
 
 ## 2. Core principle: your data stays on your device
 
-Foodlio works **without an account** and **without registration**. All the
+Saltworth works **without an account** and **without registration**. All the
 content you enter — recipes, ingredients, reports, preferences and profile data
 (e.g. business name, currency) — is stored **only locally** on your device. It is
 **never sent to our servers** (we operate no application server) **nor synced to

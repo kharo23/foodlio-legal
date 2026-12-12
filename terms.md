@@ -1,4 +1,4 @@
-# Termini di Servizio — Foodlio
+# Termini di Servizio — Saltworth
 
 **Ultimo aggiornamento: 7 giugno 2026**
 
@@ -8,12 +8,12 @@
 ---
 
 I presenti Termini di Servizio ("Termini") regolano l'uso dell'applicazione
-**Foodlio** ("l'App"), fornita da **Kharonte** ("noi"). Utilizzando l'App accetti
+**Saltworth** ("l'App"), fornita da **Kharonte** ("noi"). Utilizzando l'App accetti
 i presenti Termini. Se non li accetti, non utilizzare l'App.
 
 ## 1. Descrizione del servizio
 
-Foodlio è uno strumento per il **calcolo del food cost** e la gestione di ricette,
+Saltworth è uno strumento per il **calcolo del food cost** e la gestione di ricette,
 ingredienti e report, destinato a ristoratori, chef e consulenti. L'App funziona
 **senza account** e conserva i dati **localmente** sul dispositivo (vedi la
 [Privacy Policy](./)).
@@ -63,7 +63,7 @@ che non è escludibile per legge nei confronti dei consumatori.
 
 ## 7. Proprietà intellettuale
 
-L'App, il marchio **Foodlio**, il software, la grafica e i contenuti originali sono
+L'App, il marchio **Saltworth**, il software, la grafica e i contenuti originali sono
 di proprietà di Kharonte o dei rispettivi titolari e sono protetti dalle leggi
 applicabili. I **dati che inserisci restano tuoi**.
 
